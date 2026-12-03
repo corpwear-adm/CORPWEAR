@@ -216,6 +216,50 @@
       color: var(--silver);
     }
 
+    /* Seção Modelos Disponíveis */
+    .models-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .model-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-silver);
+      border-radius: 16px;
+      padding: 18px 15px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .model-badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #09090b;
+      background: var(--silver);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      width: fit-content;
+    }
+
+    .model-card h3 {
+      font-size: 1.05rem;
+      color: var(--accent-white);
+      margin-bottom: 6px;
+    }
+
+    .model-card p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
     /* Seção Problema */
     .problem-section {
       background: var(--bg-secondary);
@@ -499,7 +543,7 @@
       <p>A camisa tecnológica criada para a rotina dupla do futuro administrador: do escritório ao seminário à noite sem amassar, sem suar e sem manchar.</p>
       
       <a href="#oferta" class="btn-primary">Quero a Minha Camisa</a>
-      <a href="#tecnologias" class="btn-secondary">Conhecer as Tecnologias</a>
+      <a href="#modelos" class="btn-secondary">Ver Modelos Disponíveis</a>
 
       <div class="product-showcase">
         <div style="display: flex; gap: 12px; justify-content: center; margin-bottom: 16px;">
@@ -513,8 +557,8 @@
           </div>
         </div>
 
-        <h3 style="color: var(--accent-white); letter-spacing: 1px;">LINHA EXECUTIVA ADM</h3>
-        <p style="font-size: 0.85rem; margin-bottom: 0;">Modelagem inteligente • Grade por peso (50kg a 105kg)</p>
+        <h3 style="color: var(--accent-white); letter-spacing: 1px;">COLEÇÃO COMPLETA ADM</h3>
+        <p style="font-size: 0.85rem; margin-bottom: 0;">Social • Polo • T-Shirt Casual & Esportiva (50kg a 105kg)</p>
         <div class="tags-row">
           <span class="tag-pill">💧 Hidrofóbica</span>
           <span class="tag-pill">❄️ Termorregulação</span>
@@ -524,11 +568,54 @@
     </div>
   </section>
 
+  <section id="modelos" style="padding-top: 12px;">
+    <div class="container">
+      <div class="section-title">
+        <h2>Um modelo para cada momento da sua rotina</h2>
+        <p>Toda a tecnologia têxtil da CORP WEAR adaptada a 4 cortes estratégicos.</p>
+      </div>
+
+      <div class="models-grid">
+        <div class="model-card">
+          <div>
+            <span class="model-badge">Executiva</span>
+            <h3>👔 Social</h3>
+            <p>Corte alinhado e estrutura antiamassado para apresentações, entrevistas e estágios formais.</p>
+          </div>
+        </div>
+
+        <div class="model-card">
+          <div>
+            <span class="model-badge">Versátil</span>
+            <h3>👕 Polo</h3>
+            <p>Equilíbrio entre postura profissional e conforto para aulas, visitas técnicas e eventos acadêmicos.</p>
+          </div>
+        </div>
+
+        <div class="model-card">
+          <div>
+            <span class="model-badge">Dia a Dia</span>
+            <h3>◻️ T-Shirt Casual</h3>
+            <p>Visual minimalista e caimento estruturado para a rotina no campus, EJs e reuniões de grupo.</p>
+          </div>
+        </div>
+
+        <div class="model-card">
+          <div>
+            <span class="model-badge">Alta Performance</span>
+            <h3>⚡ T-Shirt Esportiva</h3>
+            <p>Máxima respirabilidade e termorregulação acelerada para treinos, jogos universitários e deslocamentos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="problem-section">
     <div class="container">
       <h2>O estágio acabou. Agora você tem seminário às 19h.</h2>
       <p>Você conhece a rotina: sair de casa cedo, enfrentar calor e transporte, passar o dia no escritório e ir direto para a faculdade apresentar um trabalho ou participar de um evento acadêmico.</p>
-      <p>Camisas sociais comuns amassam na mochila, marcam suor e mancham no primeiro café. A <strong style="color: #ffffff;">CORP WEAR</strong> une corte executivo e engenharia têxtil para acompanhar o seu ritmo.</p>
+      <p>Camisas comuns amassam na mochila, marcam suor e mancham no primeiro café. A <strong style="color: #ffffff;">CORP WEAR</strong> une modelagens inteligentes e engenharia têxtil para acompanhar todo o seu ritmo.</p>
       <div class="highlight-quote">
         “Imagem profissional desde a graduação — sem abrir mão do conforto.”
       </div>
@@ -539,7 +626,7 @@
     <div class="container">
       <div class="section-title">
         <h2>3 Pilares Tecnológicos</h2>
-        <p>Diferenciais funcionais desenhados para a rotina universitária e corporativa.</p>
+        <p>Presentes em toda a linha: Social, Polo e T-Shirts.</p>
       </div>
 
       <div class="pillar-card white-top">
@@ -549,7 +636,7 @@
 
       <div class="pillar-card silver-top">
         <h3>❄️ Termorregulação Ativa</h3>
-        <p>Microestrutura inteligente que acelera a dissipação de calor e evita marcas de suor visíveis no trajeto entre o trabalho e a aula.</p>
+        <p>Microestrutura inteligente que acelera a dissipação de calor e evita marcas de suor visíveis no trajeto entre o trabalho, o treino e a aula.</p>
       </div>
 
       <div class="pillar-card slate-top">
@@ -601,10 +688,11 @@
         <div class="offer-edition">Edição Estudante ADM</div>
         <div class="price">
           R$ 119,90
-          <span>com cupom <strong style="color: #ffffff;">ADM15</strong> aplicado</span>
+          <span>a partir de • com cupom <strong style="color: #ffffff;">ADM15</strong></span>
         </div>
 
         <ul class="benefits-list">
+          <li>Modelos Social, Polo, T-Shirt Casual e Esportiva</li>
           <li>Tecido antiamassado (dispensa ferro)</li>
           <li>Proteção hidrofóbica antimanchas</li>
           <li>Controle térmico para o dia inteiro</li>
@@ -612,7 +700,7 @@
           <li>Troca grátis de tamanho na primeira compra</li>
         </ul>
 
-        <button class="btn-primary" onclick="abrirModal('pedido')">Encomendar pelo WhatsApp</button>
+        <button class="btn-primary" onclick="abrirModal('pedido')">Escolher Modelo pelo WhatsApp</button>
       </div>
     </div>
   </section>
@@ -621,6 +709,11 @@
     <div class="container">
       <div class="section-title">
         <h2>Perguntas frequentes</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">Quais modelos estão disponíveis? <span>+</span></button>
+        <div class="faq-answer">Trabalhamos com quatro opções nas versões masculina e feminina: camisa Social, camisa Polo, T-Shirt Casual e T-Shirt Esportiva, todas equipadas com as três tecnologias da marca.</div>
       </div>
 
       <div class="faq-item">
@@ -640,7 +733,7 @@
 
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">Vocês fazem parcerias com Atléticas e EJs? <span>+</span></button>
-        <div class="faq-answer">Sim! Temos condições personalizadas para Centros Acadêmicos, Atléticas e Empresas Juniores em visitas técnicas e eventos.</div>
+        <div class="faq-answer">Sim! Temos condições personalizadas para Centros Acadêmicos, Atléticas e Empresas Juniores em visitas técnicas, eventos e jogos universitários.</div>
       </div>
     </div>
   </section>
@@ -678,7 +771,7 @@
         body.innerHTML = '<strong>Origem:</strong> Algodão certificado BCI<br><strong>Economia Hídrica:</strong> -62% de água no tingimento<br><strong>Emissão:</strong> Carbono compensado na logística.';
       } else {
         title.textContent = '✅ Cupom ADM15 Aplicado!';
-        body.innerHTML = 'Este é um checkout ilustrativo da campanha promocional. Em uma operação real, o cliente seria redirecionado ao WhatsApp com o desconto universitário ativo.';
+        body.innerHTML = 'Este é um checkout ilustrativo da campanha promocional. Em uma operação real, o cliente escolheria entre Social, Polo, T-Shirt Casual ou Esportiva direto no WhatsApp.';
       }
       modal.style.display = 'flex';
     }
@@ -686,6 +779,9 @@
     function fecharModal() {
       document.getElementById('infoModal').style.display = 'none';
     }
+  </script>
+</body>
+</html>
   </script>
 </body>
 </html>
