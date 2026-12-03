@@ -180,6 +180,7 @@
       border-radius: 999px;
       text-decoration: none;
       text-align: center;
+      margin-bottom: 12px;
       cursor: pointer;
       transition: 0.2s;
     }
@@ -187,6 +188,28 @@
     .btn-secondary:hover {
       border-color: var(--accent-white);
       background: rgba(255, 255, 255, 0.05);
+    }
+
+    .btn-tertiary {
+      display: block;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--silver);
+      border: 1px solid var(--border-silver);
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 12px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .btn-tertiary:hover {
+      border-color: var(--accent-white);
+      color: var(--accent-white);
+      background: rgba(255, 255, 255, 0.08);
     }
 
     /* Vitrine das Camisas */
@@ -544,6 +567,7 @@
       
       <a href="#oferta" class="btn-primary">Quero a Minha Camisa</a>
       <a href="#modelos" class="btn-secondary">Ver Modelos Disponíveis</a>
+      <a href="#historia" class="btn-tertiary">Conhecer Nossa História</a>
 
       <div class="product-showcase">
         <div style="display: flex; gap: 12px; justify-content: center; margin-bottom: 16px;">
@@ -622,7 +646,41 @@
     </div>
   </section>
 
-  <section id="tecnologias">
+  <section id="historia">
+    <div class="container">
+      <div class="section-title">
+        <span class="badge-top" style="margin-bottom: 10px;">📖 Nossa História</span>
+        <h2>Nascida entre o estágio e o seminário</h2>
+        <p>Como um problema real nos corredores de Administração deu origem à CORP WEAR.</p>
+      </div>
+
+      <div style="background: var(--card-bg); border: 1px solid var(--border-silver); border-radius: 20px; padding: 24px 20px;">
+        <p style="color: var(--text-muted); font-size: 0.94rem; margin-bottom: 14px;">
+          A <strong style="color: var(--accent-white);">CORP WEAR</strong> não surgiu dentro de um ateliê de moda tradicional, mas nos corredores de uma faculdade de Administração. A ideia nasceu de um dilema diário: o contraste entre a postura profissional que o mercado exige e o ritmo intenso de quem divide o dia entre estágio, transporte e aulas à noite.
+        </p>
+        <p style="color: var(--text-muted); font-size: 0.94rem; margin-bottom: 20px;">
+          Aplicando mentalidade de gestão e engenharia têxtil, criamos peças calibradas por faixa de peso com três tecnologias funcionais. O que começou com a camisa social evoluiu para quatro modelagens — <strong style="color: var(--accent-white);">Social, Polo, T-Shirt Casual e T-Shirt Esportiva</strong> — para acompanhar o estudante em toda a jornada universitária.
+        </p>
+
+        <div style="border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 16px; display: flex; flex-direction: column; gap: 12px;">
+          <div>
+            <strong style="color: var(--accent-white); font-size: 0.9rem;">01. O Diagnóstico na Rotina</strong>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 2px;">Superar o dilema entre camisas sociais que amassam e mancham de café ou camisetas básicas informais demais para o escritório.</p>
+          </div>
+          <div>
+            <strong style="color: var(--accent-white); font-size: 0.9rem;">02. Engenharia Têxtil + ESG</strong>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 2px;">Fibras hidrofóbicas e termorreguladoras unidas a uma etiqueta com QR Code que audita a origem sustentável da peça.</p>
+          </div>
+          <div>
+            <strong style="color: var(--accent-white); font-size: 0.9rem;">03. Coleção Completa ADM</strong>
+            <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 2px;">Quatro cortes estratégicos para transitar do estágio ao seminário, eventos acadêmicos e jogos universitários.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tecnologias" style="padding-top: 0;">
     <div class="container">
       <div class="section-title">
         <h2>3 Pilares Tecnológicos</h2>
@@ -671,7 +729,7 @@
           </svg>
         </div>
 
-        <button class="btn-secondary" onclick="abrirModal('esg')">Simular Leitura do Passaporte ESG</button>
+        <button class="btn-secondary" style="margin-bottom: 0;" onclick="abrirModal('esg')">Simular Leitura do Passaporte ESG</button>
       </div>
     </div>
   </section>
@@ -700,7 +758,7 @@
           <li>Troca grátis de tamanho na primeira compra</li>
         </ul>
 
-        <button class="btn-primary" onclick="abrirModal('pedido')">Escolher Modelo pelo WhatsApp</button>
+        <button class="btn-primary" style="margin-bottom: 0;" onclick="abrirModal('pedido')">Escolher Modelo pelo WhatsApp</button>
       </div>
     </div>
   </section>
@@ -749,7 +807,7 @@
     <div class="modal-content" onclick="event.stopPropagation()">
       <h3 id="modalTitle" style="color: var(--accent-white); margin-bottom: 10px;"></h3>
       <p id="modalBody" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;"></p>
-      <button class="btn-primary" onclick="fecharModal()">Fechar Demonstração</button>
+      <button class="btn-primary" style="margin-bottom: 0;" onclick="fecharModal()">Fechar Demonstração</button>
     </div>
   </div>
 
@@ -779,9 +837,6 @@
     function fecharModal() {
       document.getElementById('infoModal').style.display = 'none';
     }
-  </script>
-</body>
-</html>
   </script>
 </body>
 </html>
