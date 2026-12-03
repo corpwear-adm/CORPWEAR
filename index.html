@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CORPWEAR | Camisas Tecnológicas para Administração</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0b192c;
+      --bg-secondary: #11243e;
+      --card-bg: #152c4b;
+      --gold: #e5b822;
+      --gold-hover: #f2c938;
+      --text-light: #f8fafc;
+      --text-muted: #cbd5e1;
+      --border-gold: rgba(229, 184, 34, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Lora', serif;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 25, 44, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Lora', serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 0.5px;
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .btn-header {
+      background: var(--gold);
+      color: #0b192c;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 8px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .btn-header:hover {
+      background: var(--gold-hover);
+    }
+
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    section {
+      padding: 48px 0;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 40px;
+    }
+
+    .badge-top {
+      display: inline-block;
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      font-size: 0.78rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      line-height: 1.22;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 28px;
+    }
+
+    .btn-primary {
+      display: block;
+      width: 100%;
+      background: var(--gold);
+      color: #0b192c;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 15px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      text-align: center;
+      margin-bottom: 12px;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-hover);
+    }
+
+    .btn-secondary {
+      display: block;
+      width: 100%;
+      background: transparent;
+      color: var(--gold);
+      border: 1.5px solid var(--gold);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 13px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .product-showcase {
+      margin-top: 32px;
+      background: linear-gradient(145deg, #163156, #0f213a);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 28px 20px;
+      text-align: center;
+    }
+
+    .shirt-icon {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+
+    .tags-row {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .tag-pill {
+      font-size: 0.72rem;
+      background: rgba(11, 25, 44, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 4px 10px;
+      border-radius: 999px;
+      color: var(--gold);
+    }
+
+    .problem-section {
+      background: var(--bg-secondary);
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .problem-section h2 {
+      font-size: 1.65rem;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+
+    .problem-section p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+
+    .highlight-quote {
+      border-left: 3px solid var(--gold);
+      padding-left: 16px;
+      margin-top: 24px;
+      font-family: 'Lora', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-light);
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .section-title h2 {
+      font-size: 1.65rem;
+      margin-bottom: 8px;
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .pillar-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+      border-top: 4px solid var(--gold);
+    }
+
+    .pillar-card.green { border-top-color: #22c55e; }
+    .pillar-card.blue { border-top-color: #38bdf8; }
+    .pillar-card.amber { border-top-color: #e5b822; }
+
+    .pillar-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pillar-card p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .esg-box {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .qr-mock {
+      width: 150px;
+      height: 150px;
+      background: #ffffff;
+      margin: 18px auto;
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .offer-card {
+      background: linear-gradient(180deg, #152c4b 0%, #0e2038 100%);
+      border: 2px solid var(--gold);
+      border-radius: 22px;
+      padding: 28px 22px;
+      text-align: center;
+    }
+
+    .delivery-badge {
+      display: inline-block;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin-bottom: 14px;
+    }
+
+    .offer-edition {
+      color: var(--gold);
+      font-family: 'Lora', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .price {
+      font-family: 'Lora', serif;
+      font-size: 2.7rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin: 8px 0 18px;
+    }
+
+    .price span {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .benefits-list {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 24px;
+    }
+
+    .benefits-list li {
+      padding: 7px 0;
+      font-size: 0.92rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .benefits-list li::before {
+      content: "✦";
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    .faq-item {
+      background: var(--card-bg);
+      border-radius: 12px;
+      margin-bottom: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--text-light);
+      padding: 16px 18px;
+      text-align: left;
+      font-size: 0.95rem;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-question span {
+      color: var(--gold);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 18px 16px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 36px 20px 48px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    footer .brand {
+      font-family: 'Lora', serif;
+      color: var(--gold);
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.78);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-content {
+      background: var(--card-bg);
+      border: 1.5px solid var(--gold);
+      border-radius: 18px;
+      padding: 24px;
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">CORPWEAR</a>
+    <a href="#oferta" class="btn-header">Garantir a Minha</a>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="badge-top">🎓 Exclusiva para Estudantes de ADM</span>
+      <h1>Menos ferro de passar, mais presença na sala e no estágio.</h1>
+      <p>A camisa tecnológica criada para a rotina dupla do futuro administrador: do escritório ao seminário à noite sem amassar, sem suar e sem manchar.</p>
+      
+      <a href="#oferta" class="btn-primary">Quero a Minha Camisa</a>
+      <a href="#tecnologias" class="btn-secondary">Conhecer as Tecnologias</a>
+
+      <div class="product-showcase">
+        <div class="shirt-icon">👔</div>
+        <h3 style="color: var(--gold); letter-spacing: 1px;">LINHA EXECUTIVA ADM</h3>
+        <p style="font-size: 0.85rem; margin-bottom: 0;">Modelagem inteligente • Grade por peso (50kg a 105kg)</p>
+        <div class="tags-row">
+          <span class="tag-pill">💧 Hidrofóbica</span>
+          <span class="tag-pill">❄️ Termorregulação</span>
+          <span class="tag-pill">🌱 Passaporte ESG</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="problem-section">
+    <div class="container">
+      <h2>O estágio acabou. Agora você tem seminário às 19h.</h2>
+      <p>Você conhece a rotina: sair de casa cedo, enfrentar calor e transporte, passar o dia no escritório e ir direto para a faculdade apresentar um trabalho ou participar de um evento acadêmico.</p>
+      <p>Camisas sociais comuns amassam na mochila, marcam suor e mancham no primeiro café. A <strong>CORPWEAR</strong> une corte executivo e engenharia têxtil para acompanhar o seu ritmo.</p>
+      <div class="highlight-quote">
+        “Imagem profissional desde a graduação — sem abrir mão do conforto.”
+      </div>
+    </div>
+  </section>
+
+  <section id="tecnologias">
+    <div class="container">
+      <div class="section-title">
+        <h2>3 Pilares Tecnológicos</h2>
+        <p>Diferenciais funcionais desenhados para a rotina universitária e corporativa.</p>
+      </div>
+
+      <div class="pillar-card blue">
+        <h3>💧 Nanotecnologia Hidrofóbica</h3>
+        <p>Fibras tratadas que repelem líquidos à base de água. Caiu café minutos antes da apresentação? As gotas escorrem sem manchar o tecido.</p>
+      </div>
+
+      <div class="pillar-card amber">
+        <h3>❄️ Termorregulação Ativa</h3>
+        <p>Microestrutura inteligente que acelera a dissipação de calor e evita marcas de suor visíveis no trajeto entre o trabalho e a aula.</p>
+      </div>
+
+      <div class="pillar-card green">
+        <h3>🌱 Passaporte ESG Rastreável</h3>
+        <p>Etiqueta interna com QR Code que comprova a origem sustentável do algodão, economia hídrica e boas práticas de governança na produção.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 0;">
+    <div class="container">
+      <div class="esg-box">
+        <h3 style="font-size: 1.3rem; margin-bottom: 8px;">Transparência na Etiqueta</h3>
+        <p style="font-size: 0.88rem; color: var(--text-muted);">Cada peça possui um código único para auditar a cadeia produtiva e o impacto ambiental.</p>
+        
+        <div class="qr-mock">
+          <svg viewBox="0 0 100 100" width="120" height="120" fill="#0b192c">
+            <rect x="10" y="10" width="25" height="25" fill="none" stroke="#0b192c" stroke-width="5"/>
+            <rect x="17" y="17" width="11" height="11"/>
+            <rect x="65" y="10" width="25" height="25" fill="none" stroke="#0b192c" stroke-width="5"/>
+            <rect x="72" y="17" width="11" height="11"/>
+            <rect x="10" y="65" width="25" height="25" fill="none" stroke="#0b192c" stroke-width="5"/>
+            <rect x="17" y="72" width="11" height="11"/>
+            <rect x="45" y="12" width="8" height="8"/>
+            <rect x="45" y="28" width="12" height="8"/>
+            <rect x="12" y="45" width="15" height="8"/>
+            <rect x="38" y="45" width="22" height="10"/>
+            <rect x="68" y="45" width="20" height="8"/>
+            <rect x="45" y="65" width="10" height="22"/>
+            <rect x="65" y="65" width="12" height="12"/>
+            <rect x="80" y="78" width="10" height="12"/>
+          </svg>
+        </div>
+
+        <button class="btn-secondary" onclick="abrirModal('esg')">Simular Leitura do Passaporte ESG</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="oferta">
+    <div class="container">
+      <div class="section-title">
+        <h2>Vista a estratégia no dia a dia</h2>
+        <p>Condição especial para universitários com comprovante de matrícula.</p>
+      </div>
+
+      <div class="offer-card">
+        <span class="delivery-badge">🎓 Desconto Universitário Ativo</span>
+        <div class="offer-edition">Edição Estudante ADM</div>
+        <div class="price">
+          R$ 119,90
+          <span>com cupom <strong>ADM15</strong> aplicado</span>
+        </div>
+
+        <ul class="benefits-list">
+          <li>Tecido antiamassado (dispensa ferro)</li>
+          <li>Proteção hidrofóbica antimanchas</li>
+          <li>Controle térmico para o dia inteiro</li>
+          <li>Passaporte ESG rastreável na etiqueta</li>
+          <li>Troca grátis de tamanho na primeira compra</li>
+        </ul>
+
+        <button class="btn-primary" onclick="abrirModal('pedido')">Encomendar pelo WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>Perguntas frequentes</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">Como funciona o desconto de estudante? <span>+</span></button>
+        <div class="faq-answer">Basta enviar uma foto do seu comprovante de matrícula ou declaração do curso de Administração no atendimento para liberar 15% OFF.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">A proteção contra líquidos sai na lavagem? <span>+</span></button>
+        <div class="faq-answer">Não. O tratamento hidrofóbico é incorporado diretamente nas fibras do tecido, mantendo alta performance por dezenas de ciclos de lavagem.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">Como escolho meu tamanho? <span>+</span></button>
+        <div class="faq-answer">Trabalhamos com grade inteligente calibrada por faixa de peso (de 50 kg a 105 kg) e altura, garantindo caimento alinhado sem apertar.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">Vocês fazem parcerias com Atléticas e EJs? <span>+</span></button>
+        <div class="faq-answer">Sim! Temos condições personalizadas para Centros Acadêmicos, Atléticas e Empresas Juniores em visitas técnicas e eventos.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="brand">CORPWEAR</div>
+    <p style="margin-bottom: 8px;">Instagram: <a href="#">@corpwear.adm</a> • <a href="#oferta">WhatsApp</a></p>
+    <p style="font-size: 0.75rem; opacity: 0.7;">© 2026 CORPWEAR — Projeto Ilustrativo de Marketing.</p>
+  </footer>
+
+  <div id="infoModal" class="modal" onclick="fecharModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <h3 id="modalTitle" style="color: var(--gold); margin-bottom: 10px;"></h3>
+      <p id="modalBody" style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;"></p>
+      <button class="btn-primary" onclick="fecharModal()">Fechar Demonstração</button>
+    </div>
+  </div>
+
+  <script>
+    function toggleFaq(btn) {
+      const item = btn.parentElement;
+      const span = btn.querySelector('span');
+      item.classList.toggle('active');
+      span.textContent = item.classList.contains('active') ? '−' : '+';
+    }
+
+    function abrirModal(tipo) {
+      const modal = document.getElementById('infoModal');
+      const title = document.getElementById('modalTitle');
+      const body = document.getElementById('modalBody');
+
+      if (tipo === 'esg') {
+        title.textContent = '🌱 Passaporte ESG #ADM-2026';
+        body.innerHTML = '<strong>Origem:</strong> Algodão certificado BCI<br><strong>Economia Hídrica:</strong> -62% de água no tingimento<br><strong>Emissão:</strong> Carbono compensado na logística.';
+      } else {
+        title.textContent = '✅ Cupom ADM15 Aplicado!';
+        body.innerHTML = 'Este é um checkout ilustrativo da campanha promocional. Em uma operação real, o cliente seria redirecionado ao WhatsApp com o desconto universitário ativo.';
+      }
+      modal.style.display = 'flex';
+    }
+
+    function fecharModal() {
+      document.getElementById('infoModal').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
